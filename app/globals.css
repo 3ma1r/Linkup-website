@@ -55,13 +55,13 @@ summary::-webkit-details-marker {
 @keyframes spline-float {
   0%,
   100% {
-    transform: translateY(0) rotate(-0.15deg);
+    transform: translateY(0) rotate(0deg);
   }
   50% {
-    transform: translateY(-2px) rotate(0.15deg);
+    transform: translateY(-22px) rotate(0deg);
   }
 }
 
 .spline-slow-float {
-  animation: spline-float 18s ease-in-out infinite;
+  animation: spline-float 8s ease-in-out infinite;
 }

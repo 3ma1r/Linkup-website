@@ -41,7 +41,7 @@ export default function Hero() {
           <div className="relative flex items-center justify-center">
             <OrbitRings />
             <div className="absolute h-[420px] w-[420px] rounded-full bg-brand/20 blur-[120px] animate-pulseGlow" />
-            <div className="relative w-full max-w-[460px] spline-slow-float">
+            <div className="relative w-full max-w-[460px] spline-slow-float -translate-x-2">
               <div className="relative">
                 <PhoneSpline />
               </div>
