@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-[#0b0f14] text-white antialiased;
+}
+
+.glass-panel {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.18),
+    rgba(255, 255, 255, 0.04)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+}
+
+.light-sheen {
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.12) 0%,
+    rgba(255, 255, 255, 0.02) 45%,
+    rgba(255, 255, 255, 0) 100%
+  );
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+.spline-transparent canvas {
+  background: transparent !important;
+}
+
+.spline-fit canvas {
+  height: 100% !important;
+  width: 100% !important;
+}
+
+.spline-scale-94 {
+  transform: scale(0.94);
+  transform-origin: center;
+}
+
+
+@keyframes spline-float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-0.15deg);
+  }
+  50% {
+    transform: translateY(-2px) rotate(0.15deg);
+  }
+}
+
+.spline-slow-float {
+  animation: spline-float 18s ease-in-out infinite;
+}
